@@ -15,9 +15,10 @@ terraform {
 }
 
 provider "aws" {
-  region     = "us-east-1"
-  access_key = "AKIAIOSFODNN7EXAMPLE"
-  secret_key = "wJalrXUtnFEMI/K7MDENG/bPxRfiCYEXAMPLEKEY"
+  region = "us-east-1"
+  # Intentionally insecure: hardcoded credentials (commented out to let Realm9 inject real creds)
+  # access_key = "AKIAIOSFODNN7EXAMPLE"
+  # secret_key = "wJalrXUtnFEMI/K7MDENG/bPxRfiCYEXAMPLEKEY"
 }
 
 # =============================================================================
